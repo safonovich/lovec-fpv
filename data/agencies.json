@@ -2748,10 +2748,10 @@
   "name": "Big City",
   "site": "https://bigcitymoscow.ru",
   "email": null,
-  "phone": null,
-  "tg": null,
+  "phone": "+79999999999",
+  "tg": "@RomanPolakov",
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "bigcitymoscow"
  }

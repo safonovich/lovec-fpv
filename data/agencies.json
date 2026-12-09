@@ -1308,8 +1308,9 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null
+  "status": "sent",
+  "sent_ts": 1796801324.3780293,
+  "broadcast_ts": 1796801324.3780308
  },
  {
   "id": "agent112",
@@ -1319,9 +1320,10 @@
   "phone": "+79031701384",
   "tg": "@Realtor_Tatyana_Mamontova",
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "wa": "+79031701384"
+  "status": "sent",
+  "sent_ts": 1796801370.3283691,
+  "wa": "+79031701384",
+  "broadcast_ts": 1796801370.3283703
  },
  {
   "id": "biznesarenda",
@@ -1344,8 +1346,9 @@
   "phone": "+74956268444",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null
+  "status": "sent",
+  "sent_ts": 1796801415.997098,
+  "broadcast_ts": 1796801415.9970992
  },
  {
   "id": "choiceestate",
@@ -1595,8 +1598,9 @@
   "phone": "+79312446007",
   "tg": "@beyondspb",
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "offered",
-  "sent_ts": null
+  "status": "sent",
+  "sent_ts": 1796801461.69465,
+  "broadcast_ts": 1796801461.6946514
  },
  {
   "id": "rublevkaroad",
@@ -1780,8 +1784,9 @@
   "phone": "+74951398010",
   "tg": null,
   "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
-  "status": "offered",
-  "sent_ts": null
+  "status": "sent",
+  "sent_ts": 1796801507.3797646,
+  "broadcast_ts": 1796801507.379766
  },
  {
   "id": "peoplestate",
@@ -2000,8 +2005,9 @@
   "phone": "+74952492409",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null
+  "status": "sent",
+  "sent_ts": 1796801553.0556166,
+  "broadcast_ts": 1796801553.055618
  },
  {
   "id": "mestas",
@@ -2343,9 +2349,10 @@
   "phone": "+74951725583",
   "tg": null,
   "note": "найдено поиском: риелтор Новая Рига Рублёвка продажа домов",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "novayariga"
+  "status": "sent",
+  "sent_ts": 1796801599.5075147,
+  "id": "novayariga",
+  "broadcast_ts": 1796801599.5075161
  },
  {
   "name": "Novosel99",
@@ -2428,9 +2435,10 @@
   "phone": "+79238294803",
   "tg": null,
   "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "townhouse"
+  "status": "sent",
+  "sent_ts": 1796801645.3500123,
+  "id": "townhouse",
+  "broadcast_ts": 1796801645.3500137
  },
  {
   "name": "собственников и риэлторов",
@@ -2509,9 +2517,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "msk7"
+  "status": "sent",
+  "sent_ts": 1796801691.0150228,
+  "id": "msk7",
+  "broadcast_ts": 1796801691.0150244
  },
  {
   "name": "департамент",
@@ -2520,9 +2529,10 @@
   "phone": "+74957308727",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "gdninfo"
+  "status": "sent",
+  "sent_ts": 1796801738.464024,
+  "id": "gdninfo",
+  "broadcast_ts": 1796801738.4640255
  },
  {
   "name": "Kalinka Realty",
@@ -2531,9 +2541,10 @@
   "phone": "+74951825508",
   "tg": null,
   "note": "найдено поиском: агентство загородной недвижимости Подмосковье",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "kalinkarealty"
+  "status": "sent",
+  "sent_ts": 1796801785.505622,
+  "id": "kalinkarealty",
+  "broadcast_ts": 1796801785.5056236
  },
  {
   "name": "Mperspektiva",
@@ -2542,9 +2553,10 @@
   "phone": "+74954199388",
   "tg": "@mospers",
   "note": "найдено поиском: риелтор Новая Рига Рублёвка продажа домов",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "mperspektiva"
+  "status": "sent",
+  "sent_ts": 1796801831.8698285,
+  "id": "mperspektiva",
+  "broadcast_ts": 1796801831.8698297
  },
  {
   "name": "Справочник Подмосковья > Строительство",
@@ -2564,9 +2576,10 @@
   "phone": "+74959891070",
   "tg": "@zemexx25",
   "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "zemexx"
+  "status": "sent",
+  "sent_ts": 1796801878.9112577,
+  "id": "zemexx",
+  "broadcast_ts": 1796801878.9112592
  },
  {
   "name": "Дима может",
@@ -2575,9 +2588,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство загородной недвижимости Подмосковье",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "vk"
+  "status": "sent",
+  "sent_ts": 1796801925.9411964,
+  "id": "vk",
+  "broadcast_ts": 1796801925.9411986
  },
  {
   "name": "дачу! История загородной жизни",
@@ -2586,9 +2600,10 @@
   "phone": "+74957870530",
   "tg": "@peshkombook",
   "note": "найдено поиском: агентство загородной недвижимости Подмосковье",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "peshkombooks"
+  "status": "sent",
+  "sent_ts": 1796801972.310954,
+  "id": "peshkombooks",
+  "broadcast_ts": 1796801972.3109555
  },
  {
   "name": "MSK",

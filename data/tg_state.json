@@ -1,9 +1,9 @@
 {
- "offset": 69236369,
+ "offset": 69236371,
  "last_leads_date": "2026-12-08",
- "imap_uid": 21260,
+ "imap_uid": 21262,
  "base_empty_warned": "2026-12-08",
  "serper_cursor": 1000,
- "broadcast_on": false,
- "broadcast_date": "2026-10-12"
+ "broadcast_on": true,
+ "broadcast_date": "2026-12-09"
 }

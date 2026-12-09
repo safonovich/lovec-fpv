@@ -2769,5 +2769,71 @@
   "status": "offered",
   "sent_ts": null,
   "id": "bigcitymoscow"
+ },
+ {
+  "name": "Застройщики (девелоперы)",
+  "site": "https://terres.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
+  "status": "new",
+  "sent_ts": null,
+  "id": "terres"
+ },
+ {
+  "name": "Melina Agency",
+  "site": "https://melina-agency.ru",
+  "email": "melina@melina-agency.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство загородной недвижимости Подмосковье",
+  "status": "new",
+  "sent_ts": null,
+  "id": "melinaagency"
+ },
+ {
+  "name": "Rsdnc",
+  "site": "https://rsdnc.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "rsdnc"
+ },
+ {
+  "name": "Moskva",
+  "site": "https://moskva.xtool.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "moskva2"
+ },
+ {
+  "name": "Anosino",
+  "site": "https://anosino.ru",
+  "email": "info@anosino.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
+  "status": "new",
+  "sent_ts": null,
+  "id": "anosino"
+ },
+ {
+  "name": "Коттеджный поселок Лугинино Парк",
+  "site": "https://kp-lugininopark.ru",
+  "email": "info@park-luginino.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
+  "status": "new",
+  "sent_ts": null,
+  "id": "kplugininopark"
  }
 ]

@@ -2835,5 +2835,49 @@
   "status": "new",
   "sent_ts": null,
   "id": "kplugininopark"
+ },
+ {
+  "name": "Проспект",
+  "site": "https://msk.rubri.co",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "msk11"
+ },
+ {
+  "name": "Realthouse",
+  "site": "https://realthouse.ru",
+  "email": "info@realthouse.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "realthouse"
+ },
+ {
+  "name": "Wiserent",
+  "site": "https://wiserent.ru",
+  "email": "support@www.wiserent.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "wiserent"
+ },
+ {
+  "name": "Luxuryestate",
+  "site": "https://luxuryestate.com",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "luxuryestate"
  }
 ]

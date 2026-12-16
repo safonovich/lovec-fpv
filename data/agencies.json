@@ -2879,5 +2879,38 @@
   "status": "new",
   "sent_ts": null,
   "id": "luxuryestate"
+ },
+ {
+  "name": "Avixrealty",
+  "site": "https://avixrealty.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "avixrealty"
+ },
+ {
+  "name": "АВГУСТ в Москве, телефон",
+  "site": "https://moscow.spravochnikov.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "moscow3"
+ },
+ {
+  "name": "Creditpower",
+  "site": "https://creditpower.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "creditpower"
  }
 ]

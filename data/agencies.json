@@ -2936,5 +2936,82 @@
   "status": "new",
   "sent_ts": null,
   "id": "creditpower"
+ },
+ {
+  "name": "РЕД",
+  "site": "https://msk-red.com",
+  "email": "baramykov@mskred.com",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "mskred"
+ },
+ {
+  "name": "Ratingfirmporemontu",
+  "site": "https://ratingfirmporemontu.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "ratingfirmporemontu"
+ },
+ {
+  "name": "риэлторы на станции метро",
+  "site": "https://karta-m.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "kartam"
+ },
+ {
+  "name": "Специалисты",
+  "site": "https://atnmo.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "atnmo"
+ },
+ {
+  "name": "Колл-центр",
+  "site": "https://cc247.msk.ru",
+  "email": "info@cc247.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "cc247"
+ },
+ {
+  "name": "Buro 77",
+  "site": "https://buro77.ru",
+  "email": "info@buro77.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "buro77"
+ },
+ {
+  "name": "Moskvadeluxe",
+  "site": "https://moskvadeluxe.ru",
+  "email": "info@moskvadeluxe.ru",
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство элитной недвижимости Москва",
+  "status": "new",
+  "sent_ts": null,
+  "id": "moskvadeluxe"
  }
 ]

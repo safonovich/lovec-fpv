@@ -3013,5 +3013,49 @@
   "status": "new",
   "sent_ts": null,
   "id": "moskvadeluxe"
+ },
+ {
+  "name": "Aгентство Нeдвижимости",
+  "site": "https://moscow.cataloxy.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "moscow4"
+ },
+ {
+  "name": "Квартиры, дачи, коттеджи",
+  "site": "https://orgi.biz",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "orgi"
+ },
+ {
+  "name": "Vgorode",
+  "site": "https://vgorode.moscow",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "vgorode"
+ },
+ {
+  "name": "Dimpoisk",
+  "site": "https://dimpoisk.ru",
+  "email": null,
+  "phone": null,
+  "tg": null,
+  "note": "найдено поиском: агентство недвижимости Москва контакты",
+  "status": "new",
+  "sent_ts": null,
+  "id": "dimpoisk"
  }
 ]

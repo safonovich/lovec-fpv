@@ -2626,9 +2626,10 @@
   "phone": "+79952043438",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "msk8"
+  "status": "sent",
+  "sent_ts": 1797509297.8398044,
+  "id": "msk8",
+  "broadcast_ts": 1797509297.8398054
  },
  {
   "name": "Инфинити",
@@ -2681,9 +2682,10 @@
   "phone": "+78002004242",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "msk10"
+  "status": "sent",
+  "sent_ts": 1797509345.686271,
+  "id": "msk10",
+  "broadcast_ts": 1797509345.6862726
  },
  {
   "name": "SPR",
@@ -2714,9 +2716,10 @@
   "phone": "+74950098023",
   "tg": "@moscownewsagency",
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "mskagency"
+  "status": "sent",
+  "sent_ts": 1797509393.4042153,
+  "id": "mskagency",
+  "broadcast_ts": 1797509393.4042163
  },
  {
   "name": "Иркутск",
@@ -2736,9 +2739,10 @@
   "phone": null,
   "tg": "@meduzalive",
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "meduza"
+  "status": "sent",
+  "sent_ts": 1797509441.1734803,
+  "id": "meduza",
+  "broadcast_ts": 1797509441.1734812
  },
  {
   "name": "Interfax Russia",
@@ -2769,9 +2773,10 @@
   "phone": "+74955002656",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "offered",
-  "sent_ts": null,
-  "id": "aadres"
+  "status": "sent",
+  "sent_ts": 1797509488.088527,
+  "id": "aadres",
+  "broadcast_ts": 1797509488.088528
  },
  {
   "name": "Big City",
@@ -2787,11 +2792,11 @@
  {
   "name": "Застройщики (девелоперы)",
   "site": "https://terres.ru",
-  "email": null,
+  "email": "info@terres.ru",
   "phone": null,
   "tg": null,
   "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "terres"
  },
@@ -2802,9 +2807,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство загородной недвижимости Подмосковье",
-  "status": "new",
-  "sent_ts": null,
-  "id": "melinaagency"
+  "status": "sent",
+  "sent_ts": 1797509535.0106273,
+  "id": "melinaagency",
+  "broadcast_ts": 1797509535.0106285
  },
  {
   "name": "Rsdnc",
@@ -2813,7 +2819,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "rsdnc"
  },
@@ -2824,7 +2830,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "moskva2"
  },
@@ -2835,9 +2841,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
-  "status": "new",
-  "sent_ts": null,
-  "id": "anosino"
+  "status": "sent",
+  "sent_ts": 1797509581.904112,
+  "id": "anosino",
+  "broadcast_ts": 1797509581.904113
  },
  {
   "name": "Коттеджный поселок Лугинино Парк",
@@ -2846,9 +2853,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: застройщик коттеджных посёлков Подмосковье отдел продаж",
-  "status": "new",
-  "sent_ts": null,
-  "id": "kplugininopark"
+  "status": "sent",
+  "sent_ts": 1797509629.6953418,
+  "id": "kplugininopark",
+  "broadcast_ts": 1797509629.6953428
  },
  {
   "name": "Проспект",
@@ -2868,9 +2876,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
-  "sent_ts": null,
-  "id": "realthouse"
+  "status": "sent",
+  "sent_ts": 1797509677.4697533,
+  "id": "realthouse",
+  "broadcast_ts": 1797509677.4697545
  },
  {
   "name": "Wiserent",
@@ -2879,9 +2888,10 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
-  "sent_ts": null,
-  "id": "wiserent"
+  "status": "sent",
+  "sent_ts": 1797509724.477842,
+  "id": "wiserent",
+  "broadcast_ts": 1797509724.4778435
  },
  {
   "name": "Luxuryestate",

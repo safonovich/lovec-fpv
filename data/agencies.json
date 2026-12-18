@@ -2865,7 +2865,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "msk11"
  },
@@ -2896,11 +2896,11 @@
  {
   "name": "Luxuryestate",
   "site": "https://luxuryestate.com",
-  "email": null,
+  "email": "info@luxuryestate.com",
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "luxuryestate"
  },
@@ -2911,7 +2911,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "avixrealty"
  },

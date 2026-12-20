@@ -2955,7 +2955,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "ratingfirmporemontu"
  },
@@ -2966,7 +2966,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "kartam"
  },
@@ -2977,7 +2977,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "atnmo"
  },

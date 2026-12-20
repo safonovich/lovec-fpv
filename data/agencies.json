@@ -2876,7 +2876,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "sent",
+  "status": "bounced",
   "sent_ts": 1797509677.4697533,
   "id": "realthouse",
   "broadcast_ts": 1797509677.4697545

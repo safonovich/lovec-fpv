@@ -2629,7 +2629,8 @@
   "status": "sent",
   "sent_ts": 1797509297.8398044,
   "id": "msk8",
-  "broadcast_ts": 1797509297.8398054
+  "broadcast_ts": 1797509297.8398054,
+  "followup_ts": 1797861235.576728
  },
  {
   "name": "Инфинити",
@@ -2685,7 +2686,8 @@
   "status": "sent",
   "sent_ts": 1797509345.686271,
   "id": "msk10",
-  "broadcast_ts": 1797509345.6862726
+  "broadcast_ts": 1797509345.6862726,
+  "followup_ts": 1797861237.2346509
  },
  {
   "name": "SPR",
@@ -2719,7 +2721,8 @@
   "status": "sent",
   "sent_ts": 1797509393.4042153,
   "id": "mskagency",
-  "broadcast_ts": 1797509393.4042163
+  "broadcast_ts": 1797509393.4042163,
+  "followup_ts": 1797861239.1007826
  },
  {
   "name": "Иркутск",
@@ -2742,7 +2745,8 @@
   "status": "sent",
   "sent_ts": 1797509441.1734803,
   "id": "meduza",
-  "broadcast_ts": 1797509441.1734812
+  "broadcast_ts": 1797509441.1734812,
+  "followup_ts": 1797861240.797922
  },
  {
   "name": "Interfax Russia",
@@ -2776,7 +2780,8 @@
   "status": "sent",
   "sent_ts": 1797509488.088527,
   "id": "aadres",
-  "broadcast_ts": 1797509488.088528
+  "broadcast_ts": 1797509488.088528,
+  "followup_ts": 1797861242.76822
  },
  {
   "name": "Big City",
@@ -2810,7 +2815,8 @@
   "status": "sent",
   "sent_ts": 1797509535.0106273,
   "id": "melinaagency",
-  "broadcast_ts": 1797509535.0106285
+  "broadcast_ts": 1797509535.0106285,
+  "followup_ts": 1797861244.3013961
  },
  {
   "name": "Rsdnc",
@@ -2844,7 +2850,8 @@
   "status": "sent",
   "sent_ts": 1797509581.904112,
   "id": "anosino",
-  "broadcast_ts": 1797509581.904113
+  "broadcast_ts": 1797509581.904113,
+  "followup_ts": 1797861245.8077004
  },
  {
   "name": "Коттеджный поселок Лугинино Парк",
@@ -2856,7 +2863,8 @@
   "status": "sent",
   "sent_ts": 1797509629.6953418,
   "id": "kplugininopark",
-  "broadcast_ts": 1797509629.6953428
+  "broadcast_ts": 1797509629.6953428,
+  "followup_ts": 1797861247.3118172
  },
  {
   "name": "Проспект",
@@ -2891,7 +2899,8 @@
   "status": "sent",
   "sent_ts": 1797509724.477842,
   "id": "wiserent",
-  "broadcast_ts": 1797509724.4778435
+  "broadcast_ts": 1797509724.4778435,
+  "followup_ts": 1797861249.245578
  },
  {
   "name": "Luxuryestate",
@@ -2985,10 +2994,10 @@
   "name": "Колл-центр",
   "site": "https://cc247.msk.ru",
   "email": "info@cc247.ru",
-  "phone": null,
+  "phone": "+78007077228",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "cc247"
  },
@@ -2996,10 +3005,10 @@
   "name": "Buro 77",
   "site": "https://buro77.ru",
   "email": "info@buro77.ru",
-  "phone": null,
-  "tg": null,
+  "phone": "+74951182211",
+  "tg": "@buro77_ru",
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "buro77"
  },
@@ -3007,10 +3016,10 @@
   "name": "Moskvadeluxe",
   "site": "https://moskvadeluxe.ru",
   "email": "info@moskvadeluxe.ru",
-  "phone": null,
+  "phone": "+74952152663",
   "tg": null,
   "note": "найдено поиском: агентство элитной недвижимости Москва",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "moskvadeluxe"
  },

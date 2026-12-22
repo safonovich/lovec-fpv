@@ -3030,7 +3030,7 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "moscow4"
  },
@@ -3038,10 +3038,10 @@
   "name": "Квартиры, дачи, коттеджи",
   "site": "https://orgi.biz",
   "email": null,
-  "phone": null,
+  "phone": "+79953321987",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "orgi"
  },
@@ -3050,9 +3050,9 @@
   "site": "https://vgorode.moscow",
   "email": null,
   "phone": null,
-  "tg": null,
+  "tg": "@vg_msk",
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "vgorode"
  },

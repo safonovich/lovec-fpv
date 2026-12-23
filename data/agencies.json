@@ -3063,18 +3063,18 @@
   "phone": null,
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "dimpoisk"
  },
  {
   "name": "СТОЛИЦА",
   "site": "https://st0lica.ru",
-  "email": null,
-  "phone": null,
+  "email": "info@st0lica.ru",
+  "phone": "+74996775966",
   "tg": null,
   "note": "найдено поиском: агентство недвижимости Москва контакты",
-  "status": "new",
+  "status": "offered",
   "sent_ts": null,
   "id": "st0lica"
  }
